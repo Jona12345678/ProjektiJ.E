@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Rinesecouture</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <script src="products.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Rinesecouture<span>.</span></a>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <a href="#shopping-bag" class="bag">Bag (<span class="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-title">
+        <p>OUR COLLECTION</p>
+        <h1>Discover Your Style</h1>
+    </section>
+
+    <section class="section">
+
+        <h2>All Dresses</h2>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Evening">Evening</button>
+            <button class="filter-btn" data-category="Casual">Casual</button>
+            <button class="filter-btn" data-category="Party">Party</button>
+        </div>
+
+        <select id="sort">
+            <option value="default">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+
+        <p id="product-total"></p>
+
+        <div class="products" id="shop-products"></div>
+
+    </section>
+
+    <section class="section cart-section" id="shopping-bag">
+        <h2>My Shopping Bag</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>Total: €<span id="cart-total">0</span></h3>
+
+        <button class="btn" id="clear-cart">Clear Bag</button>
+
+        <p class="small">Demo shopping bag. No real payment is processed.</p>
+    </section>
+
+</main>
+
+<footer>
+    <h2>Rinesecouture.</h2>
+    <p>Elegance in every detail.</p>
+    <p>Instagram: <a href="https://www.instagram.com/rinesecouture/?hl=en" target="_blank" rel="noopener noreferrer">@rinesecouture</a></p>
+    <p>© 2026 Rinesecouture. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
