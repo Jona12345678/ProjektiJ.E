@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Rinesecouture</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Rinesecouture<span>.</span></a>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <a href="shop.html" class="bag">Bag (<span class="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main class="auth-section">
+
+    <section class="auth-box register-box">
+        <p>JOIN OUR COMMUNITY</p>
+        <h1>Create Account</h1>
+
+        <form id="register-form">
+
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" required>
+
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" required>
+
+            <label for="register-email">Email</label>
+            <input type="email" id="register-email" required>
+
+            <label for="birth-date">Date of Birth</label>
+            <input type="date" id="birth-date" required>
+
+            <label for="style">Favorite Dress Style</label>
+            <select id="style" required>
+                <option value="">Choose a style</option>
+                <option value="Evening">Evening Dresses</option>
+                <option value="Casual">Casual Dresses</option>
+                <option value="Party">Party Dresses</option>
+            </select>
+
+            <label>Gender</label>
+
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="Female" required> Female</label>
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+
+            <label for="register-password">Password</label>
+            <div class="password-box">
+                <input type="password" id="register-password" required minlength="6">
+                <button type="button" class="show-password" data-input="register-password">Show</button>
+            </div>
+
+            <label for="confirm-password">Confirm Password</label>
+            <div class="password-box">
+                <input type="password" id="confirm-password" required>
+                <button type="button" class="show-password" data-input="confirm-password">Show</button>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="terms" required>
+                    I accept the Terms and Conditions.
+                </label>
+
+                <label>
+                    <input type="checkbox" id="newsletter">
+                    I want to receive news and offers.
+                </label>
+            </div>
+
+            <button type="submit" class="btn">CREATE ACCOUNT</button>
+
+            <p id="register-message"></p>
+
+        </form>
+
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+    </section>
+
+</main>
+
+<footer>
+    <h2>Rinesecouture.</h2>
+    <p>Elegance in every detail.</p>
+    <p>© 2026 Rinesecouture.</p>
+</footer>
+
+</body>
+</html>
