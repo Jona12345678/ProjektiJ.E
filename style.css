@@ -14,6 +14,10 @@ body {
     flex-direction: column;
 }
 
+main {
+    flex: 1;
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -27,6 +31,7 @@ img {
 button, input, select {
     font-family: inherit;
 }
+
 
 header {
     background-color: #f8f5f0;
@@ -81,27 +86,25 @@ header {
     background: none;
     border: none;
     font-size: 25px;
-    cursor: pointer;
 }
+
 
 .btn {
     display: inline-block;
     background-color: #292522;
     color: white;
-    padding: 14px 28px;
+    padding: 13px 25px;
     border: none;
     cursor: pointer;
     font-size: 12px;
     letter-spacing: 1px;
     margin-top: 15px;
-    text-align: center;
-    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .btn:hover {
     background-color: #b89a75;
-    transform: translateY(-2px);
 }
+
 
 .slider {
     height: 600px;
@@ -155,12 +158,8 @@ header {
     transform: translateY(-50%);
     border: none;
     background: white;
-    color: #292522;
-    padding: 13px 17px;
+    padding: 13px;
     cursor: pointer;
-    font-size: 22px;
-    z-index: 10;
-    border-radius: 3px;
 }
 
 .prev {
@@ -171,10 +170,6 @@ header {
     right: 15px;
 }
 
-.prev:hover, .next:hover {
-    background: #b89a75;
-    color: white;
-}
 
 .intro {
     text-align: center;
@@ -193,6 +188,7 @@ header {
     margin: 15px 0;
 }
 
+
 .section {
     padding: 70px 7%;
 }
@@ -204,6 +200,7 @@ header {
     margin-bottom: 35px;
 }
 
+
 .categories {
     display: flex;
     gap: 25px;
@@ -212,11 +209,9 @@ header {
 .category {
     flex: 1;
     text-align: center;
-    min-width: 0;
 }
 
 .category img {
-    width: 100%;
     height: 400px;
     object-fit: cover;
 }
@@ -231,6 +226,7 @@ header {
     color: #b89a75;
 }
 
+
 .products {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -238,15 +234,47 @@ header {
     width: 100%;
 }
 
-.products .product-card {
+.product {
+    text-align: center;
     min-width: 0;
 }
 
-.products img {
+.product img {
     width: 100%;
-    height: 350px;
-    object-fit: cover;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    object-fit: contain;
 }
+
+.product h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.product p {
+    margin: 8px 0;
+}
+
+
+.newsletter {
+    background-color: #e9dfd3;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.newsletter h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.newsletter input {
+    padding: 14px;
+    width: 250px;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+}
+
 
 .page-title {
     background: #e9dfd3;
@@ -265,6 +293,51 @@ header {
     font-size: 45px;
     margin-top: 10px;
 }
+
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid #cfc4b7;
+    cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #292522;
+    color: white;
+}
+
+#sort {
+    padding: 10px;
+    margin-bottom: 25px;
+    background: transparent;
+    border: 1px solid #cfc4b7;
+}
+
+
+.cart-section {
+    background: #e9dfd3;
+}
+
+.cart-section h3 {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.small {
+    font-size: 12px;
+    margin-top: 15px;
+}
+
 
 .about {
     display: flex;
@@ -300,14 +373,6 @@ header {
     margin-bottom: 15px;
 }
 
-.about-text .btn {
-    display: block;
-    width: fit-content;
-    margin: 25px auto 0;
-    padding: 14px 28px;
-    text-align: center;
-}
-
 .values {
     display: flex;
     gap: 25px;
@@ -325,191 +390,11 @@ header {
     margin-bottom: 15px;
 }
 
-.newsletter {
-    text-align: center;
-    padding: 70px 20px;
-    background-color: #f8f5f0;
-}
-
-.newsletter h2 {
-    font-family: Georgia, serif;
-    font-size: 34px;
-    margin-bottom: 15px;
-}
-
-.newsletter p {
-    font-size: 14px;
-    margin-bottom: 20px;
-}
-
-.newsletter form {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.newsletter input {
-    width: 280px;
-    padding: 13px;
-    border: 1px solid #c9b9a6;
-    background: white;
-    outline: none;
-}
-
-.newsletter input:focus {
-    border-color: #b89a75;
-}
-
-.newsletter .btn {
-    margin-top: 0;
-}
-
-#newsletter-message {
-    margin-top: 15px;
-}
-
-footer {
-    background: #292522;
-    color: white;
-    text-align: center;
-    padding: 45px 20px;
-}
-
-footer h2 {
-    font-family: Georgia, serif;
-    margin-bottom: 10px;
-}
-
-footer p {
-    font-size: 12px;
-    color: #d0c8bf;
-    margin: 8px 0;
-}
-
-@media (max-width: 900px) {
-
-    .nav-links {
-        gap: 15px;
-    }
-
-    .category img {
-        height: 320px;
-    }
-
-    .about {
-        gap: 30px;
-    }
-
-    .about-image {
-        flex: 0 0 40%;
-    }
-
-    .products {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 650px) {
-
-    .navbar {
-        flex-wrap: wrap;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        flex-direction: column;
-        width: 100%;
-        gap: 15px;
-        order: 4;
-    }
-
-    .nav-links.show {
-        display: flex;
-    }
-
-    .slider {
-        height: 500px;
-    }
-
-    .slide-text {
-        left: 5%;
-        right: 5%;
-        padding: 20px;
-    }
-
-    .slide-text h1 {
-        font-size: 32px;
-    }
-
-    .categories {
-        flex-direction: column;
-    }
-
-    .category img {
-        height: 350px;
-    }
-
-    .about, .values {
-        flex-direction: column;
-    }
-
-    .about {
-        padding: 45px 5%;
-    }
-
-    .about-image {
-        width: 100%;
-        flex: none;
-    }
-
-    .about-image img {
-        height: 350px;
-    }
-
-    .about-text {
-        width: 100%;
-        text-align: left;
-    }
-
-    .about-text .btn {
-        margin: 25px auto 0;
-    }
-
-    .page-title h1 {
-        font-size: 34px;
-    }
-
-    .products {
-        grid-template-columns: 1fr;
-    }
-
-    .products img {
-        height: 400px;
-    }
-
-    .newsletter form {
-        flex-direction: column;
-    }
-
-    .newsletter input,
-    .newsletter .btn {
-        width: 100%;
-        max-width: 320px;
-    }
-}
 
 .auth-section {
     display: flex;
-    flex: 1;
     justify-content: center;
-    align-items: center;
-    padding: 60px 20px;
+    padding: 70px 20px;
 }
 
 .auth-box {
@@ -595,7 +480,8 @@ footer p {
     font-size: 12px;
 }
 
-#login-message, #register-message {
+#login-message, #register-message,
+#newsletter-message {
     font-size: 13px;
     margin-top: 15px;
     text-align: center;
@@ -606,28 +492,114 @@ footer p {
     font-size: 13px;
 }
 
-.register-box .radio-group input,
-.register-box .checkbox-group input {
-    accent-color: #b89a75;
-    cursor: pointer;
+
+footer {
+    background: #292522;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: auto;
 }
 
-.register-box .checkbox-group {
-    flex-direction: column;
-    gap: 12px;
-    margin-top: 20px;
+footer h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 10px;
 }
 
-.register-box .checkbox-group label {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+footer p {
+    font-size: 12px;
+    color: #d0c8bf;
+    margin: 8px 0;
 }
+
+
+@media (max-width: 900px) {
+
+    .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product img {
+        height: auto;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
 
 @media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        order: 4;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .slider {
+        height: 500px;
+    }
+
+    .slide-text {
+        left: 5%;
+        right: 5%;
+        padding: 20px;
+    }
+
+    .slide-text h1 {
+        font-size: 32px;
+    }
+
+    .categories, .about, .values {
+        flex-direction: column;
+    }
+
+    .category img {
+        height: 350px;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product img {
+        height: auto;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .page-title h1 {
+        font-size: 34px;
+    }
 
     .auth-box {
         padding: 25px 18px;
     }
 
+    .newsletter input {
+        width: 100%;
+    }
 }
